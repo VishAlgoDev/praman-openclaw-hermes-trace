@@ -1,0 +1,17 @@
+{
+  "name": "praman-openclaw-hermes-trace",
+  "version": "1.0.0",
+  "description": "Observable pre-signature execution audit tracer for OpenClaw and Hermes autonomous agent tool calls powered by Telegraph MCP and Solana Spend Guard.",
+  "type": "module",
+  "scripts": {
+    "test": "node examples/openclaw-hermes-trace/run-hermes-audit-trace.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@solana/web3.js": "^1.95.8",
+    "@x402/evm": "^2.30.0",
+    "@x402/fetch": "^2.30.0",
+    "viem": "^2.57.17"
+  },
+  "license": "MIT"
+}
